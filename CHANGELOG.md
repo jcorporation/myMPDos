@@ -4,9 +4,20 @@ https://github.com/jcorporation/myMPDos/
 
 ***
 
+## myMPDos v1.10.0 (2026-12-06)
+
+This release is build up on Alpine Linux 3.25.0.
+
+### Changelog
+
+- Alpine Linux 3.25.0
+- MPD 0.25.1 is now the default stable version
+
+***
+
 ## myMPDos v1.9.3 (2026-11-05)
 
-This release is build up on Alpine Linux 3.24.4
+This release is build up on Alpine Linux 3.24.4.
 
 ### Changelog
 
