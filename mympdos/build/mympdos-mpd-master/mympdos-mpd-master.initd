@@ -9,6 +9,8 @@ command=/usr/bin/mpd
 command_args="$MPD_OPTS"
 
 command_user="${M_USER:-mpd}:${M_GROUP:-audio}"
+command_background="yes"
+pidfile="/run/mpd/$name.pid"
 
 # Allow mpd to configure real-time scheduling.
 # See https://www.musicpd.org/doc/html/user.html#real-time-scheduling.
@@ -19,9 +21,9 @@ depend() {
 	need localmount
 	use net netmount nfsmount esound pulseaudio
 	after firewall
-} 
+}
 
 start_pre() {
 	checkpath --directory --quiet \
-		--owner "${M_USER:-mpd}" --mode 0775 /var/run/mpd
+		--owner "${M_USER:-mpd}" --mode 0775 /run/mpd
 }
